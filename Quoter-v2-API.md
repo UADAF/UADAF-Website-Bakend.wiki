@@ -1,5 +1,3 @@
-# Quoter/v2 API
-
 Quoter/v2 is the second version of quoter API created to get, store and add new quotes. It's supports next operations on quotes list:
  - Separating by different repositories (resolvers).
  - Adding new quote to repository by PUT request.
